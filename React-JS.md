@@ -5,3 +5,9 @@
 + [Adding authentication to your React Flux app](https://auth0.com/blog/2015/04/09/adding-authentication-to-your-react-flux-app/)
 
 + [React.js Tutorial Pt 3: Architecting React.js Apps with Flux.](http://tylermcginnis.com/reactjs-tutorial-pt-3-architecting-react-js-apps-with-flux/)
+
++ [React.js Introduction For People Who Know Just Enough jQuery To Get By](http://reactfordesigners.com/labs/reactjs-introduction-for-people-who-know-just-enough-jquery-to-get-by/)
+
++ [Navigating the React.JS Ecosystem](http://www.toptal.com/react/navigating-the-react-ecosystem)
+
++ [build with react](http://buildwithreact.com/)
