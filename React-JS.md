@@ -12,4 +12,6 @@
 
 + [build with react](http://buildwithreact.com/)
 
++ [React + Flux Backed by Rails API - Part 2](http://fancypixel.github.io/blog/2015/01/29/react-plus-flux-backed-by-rails-api-part-2/)
+
 + [Selecting SPA Framework](http://todomvc.com/)
