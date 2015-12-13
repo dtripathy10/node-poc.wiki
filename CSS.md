@@ -1,5 +1,3 @@
-### CSS Tutorial
-
 + [FONT SIZING WITH REM](http://snook.ca/archives/html_and_css/font-size-with-rem)
 
 + [CSS Specificity And Inheritance](http://www.smashingmagazine.com/2010/04/css-specificity-and-inheritance/)
