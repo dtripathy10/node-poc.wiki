@@ -1,5 +1,4 @@
 ###### Relational Database
-----
 
 + [node-sqlite3](https://github.com/mapbox/node-sqlite3)
 
@@ -13,7 +12,6 @@
 
 
 ###### mongoose
-----
 
 + http://adrianmejia.com/blog/2014/10/01/creating-a-restful-api-tutorial-with-nodejs-and-mongodb/
 
