@@ -1,4 +1,3 @@
-### Ember.js
 
 + [Ember Services Tutorial](http://www.programwitherik.com/ember-services-tutorial/)
 
