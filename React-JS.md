@@ -1,4 +1,8 @@
-+ https://facebook.github.io/react/index.html
++ https://facebook.github.io/react/
+
++ https://facebook.github.io/flux/
+
++ https://github.com/rackt/react-router
 
 + [A comprehensive React and Flux tutorial part 1: React](http://spapas.github.io/2015/06/05/comprehensive-react-flux-tutorial/)
 
@@ -14,14 +18,10 @@
 
 + [React + Flux Backed by Rails API - Part 2](http://fancypixel.github.io/blog/2015/01/29/react-plus-flux-backed-by-rails-api-part-2/)
 
-+ [Selecting SPA Framework](http://todomvc.com/)
-
 + https://scotch.io/tutorials/learning-react-getting-started-and-concepts
-
-+ https://facebook.github.io/flux/
-
-+ https://facebook.github.io/react/
 
 + http://ryanclark.me/getting-started-with-flux/
 
-+ https://blog.risingstack.com/the-react-way-getting-started-tutorial/
++ [The React.js Way: Getting Started Tutorial](https://blog.risingstack.com/the-react-way-getting-started-tutorial/)
+
++ [Selecting SPA Framework](http://todomvc.com/)
