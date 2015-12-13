@@ -4,6 +4,8 @@
 
 + [node-mysql](https://github.com/felixge/node-mysql)
 
++ https://codeforgeek.com/2015/01/nodejs-mysql-tutorial/ 
+
 + [Sequelize](http://docs.sequelizejs.com/en/latest/)
 
 + [Knex.js](http://knexjs.org/)
