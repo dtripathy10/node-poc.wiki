@@ -15,3 +15,13 @@
 + [React + Flux Backed by Rails API - Part 2](http://fancypixel.github.io/blog/2015/01/29/react-plus-flux-backed-by-rails-api-part-2/)
 
 + [Selecting SPA Framework](http://todomvc.com/)
+
++ https://scotch.io/tutorials/learning-react-getting-started-and-concepts
+
++ https://facebook.github.io/flux/
+
++ https://facebook.github.io/react/
+
++ http://ryanclark.me/getting-started-with-flux/
+
++ https://blog.risingstack.com/the-react-way-getting-started-tutorial/
