@@ -25,3 +25,7 @@
 + [The React.js Way: Getting Started Tutorial](https://blog.risingstack.com/the-react-way-getting-started-tutorial/)
 
 + [Selecting SPA Framework](http://todomvc.com/)
+
+#### Integration
+
++ [reflux](https://github.com/reflux/refluxjs)
