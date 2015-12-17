@@ -1,11 +1,4 @@
-### subqueries in SQL
----------------
-
-#### Lecture 06-04
-
-#### Subquery in where clause
-
-+ Reference : https://www.youtube.com/watch?v=IJPXosPGLTU&index=13&list=PL6hGtHedy2Z4EkgY76QOcueU8lAC4o6c3
+## [Lecture-06-04: Subquery in where clause ](https://www.youtube.com/watch?v=IJPXosPGLTU&index=13&list=PL6hGtHedy2Z4EkgY76QOcueU8lAC4o6c3)
 
 ```sql
 SELECT sid,
