@@ -19,9 +19,9 @@ FROM student,
 WHERE student.sid = apply.sid
   AND major = 'CS'
 ```
-+ It will not return distinct record, so will have to add 'distinct' keyword
++ It will not return distinct record, so will have to add `distinct` operator
 
-+ Duplicate may impact the result set when we use aggregate function like avg
++ Duplicate may impact the result set when we use aggregate function like `avg`
 
 #### corelate subquery in where clause
 
@@ -35,7 +35,7 @@ WHERE EXISTS
      WHERE c2.STATE = c1.STATE
        AND c1.cname <> c2.cname)
 ```
-+ maximum enrollment without max function
++ maximum enrollment without using `max` function
 
 ```sql
 SELECT sNmae
@@ -54,7 +54,7 @@ FROM student s1,
      student s2
 WHERE s1.gpa > s2.gpa;
 ```
-+ It does not work as expected, because it is checking for some ('any') not 'all'
++ It does not work as expected, because it is checking for some (`any` operator) not `all` operator
 
 ```sql
 SELECT sname,
@@ -64,21 +64,6 @@ WHERE gpa >= ALL
     (SELECT gpa
      FROM student)
 ```
-+ any/all operator can be written exist or not exist operator. Tricky operator, so analyse query before using it.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
++ `any/all` operator can be written `exist` or `not exist` operator. Tricky operator, so analyse query before using it.
 
 
