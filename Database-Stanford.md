@@ -144,7 +144,7 @@ WHERE gpa >= ALL
 
 ## Oracle PL/SQL
 
-+ http://infolab.stanford.edu/~ullman/fcdb/oracle/or-plsql.html#basic structure of pl/sql
++ http://infolab.stanford.edu/~ullman/fcdb/oracle/or-plsql.html
 
 + https://web.stanford.edu/dept/itss/docs/oracle/10gR2/appdev.102/b14261/sqloperations.htm
 
