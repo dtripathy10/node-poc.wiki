@@ -158,6 +158,7 @@ WHERE gpa >= ALL
 
 + [Common Mistakes in Oracle PL/SQL Programming](https://www.youtube.com/watch?v=ecNP8KBX_sc)
 
++ [Oracle PL/SQL - Oresoft LWC](https://www.youtube.com/playlist?list=PL3245012E0631F7AE)
 
 #### Bitmap Index
 ----
