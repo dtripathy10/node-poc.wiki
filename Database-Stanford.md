@@ -142,6 +142,23 @@ WHERE gpa >= ALL
 ```
 + `any/all` operator can be written `exist` or `not exist` operator. Tricky operator, so analyse query before using it.
 
+## Oracle PL/SQL
+
++ http://infolab.stanford.edu/~ullman/fcdb/oracle/or-plsql.html#basic structure of pl/sql
+
++ https://web.stanford.edu/dept/itss/docs/oracle/10gR2/appdev.102/b14261/sqloperations.htm
+
++ http://plsql-tutorial.com/index.htm
+
++ [Oracle 11G PLSQL Part 3 PLSQL Variables](https://www.youtube.com/watch?v=Bx5fIyZFv-g)
+
++ [Oracle 11G PLSQL Part 4 Working with Procedures](https://www.youtube.com/watch?v=HrbFUGZgfTE)
+
++ [Oracle 11G PLSQL Part 5 Working with Functions](https://www.youtube.com/watch?v=-oSqJV8QNDE)
+
++ [Common Mistakes in Oracle PL/SQL Programming](https://www.youtube.com/watch?v=ecNP8KBX_sc)
+
+
 #### Bitmap Index
 ----
 + [Why do we need Bit Map Index](https://www.youtube.com/watch?v=Qb7cmGBSHXo)
@@ -216,12 +233,4 @@ WHERE gpa >= ALL
 + [datetime function ppt](http://www-is.offis.uni-oldenburg.de/sqlkurs/sql/pdf/Les16.pdf)
 + [Oracle Datetime functions](http://www.w3resource.com/oracle/datetime-functions/)
 + [Minimalistic Oracle](http://minimalistic-oracle.blogspot.in/2014/02/working-with-time-zone-information.html)
-
-#### PL/SQL in Oracle
-----
-
-+ [Oracle 11G PLSQL Part 3 PLSQL Variables](https://www.youtube.com/watch?v=Bx5fIyZFv-g)
-+ [Oracle 11G PLSQL Part 4 Working with Procedures](https://www.youtube.com/watch?v=HrbFUGZgfTE)
-+ [Oracle 11G PLSQL Part 5 Working with Functions](https://www.youtube.com/watch?v=-oSqJV8QNDE)
-+ [Common Mistakes in Oracle PL/SQL Programming](https://www.youtube.com/watch?v=ecNP8KBX_sc)
 
