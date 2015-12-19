@@ -160,6 +160,8 @@ WHERE gpa >= ALL
 
 + [Oracle PL/SQL - Oresoft LWC](https://www.youtube.com/playlist?list=PL3245012E0631F7AE)
 
++ [PL/SQL - TutorialsPont](http://www.tutorialspoint.com/plsql/plsql_arrays.htm)
+
 #### Bitmap Index
 ----
 + [Why do we need Bit Map Index](https://www.youtube.com/watch?v=Qb7cmGBSHXo)
