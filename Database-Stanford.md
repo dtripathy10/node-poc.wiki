@@ -1,30 +1,12 @@
-#### DB Course
+## DB Course
 
 + [CS145 Introduction to Databases](http://web.stanford.edu/class/cs145/)
 
++ [Database Stanford Dbclass](https://www.youtube.com/playlist?list=PL6hGtHedy2Z4EkgY76QOcueU8lAC4o6c3)
 
------
-+ http://www.cs.duke.edu/courses/fall04/cps116/lectures/11-recursion.pdf
-+ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.367.6352&rep=rep1&type=pdf
-+ http://philip.greenspun.com/sql/
++ [18 Essential SQL Interview Questions (Toptal)](http://www.toptal.com/sql/interview-questions)
 
-``` sql
-drop table test_connect_by;
-
-create table test_connect_by (
-  parent_1     number,
-  child_1      number
-);
-
-insert into test_connect_by values (1,2);
-insert into test_connect_by values ( 2,3);
-insert into test_connect_by values ( 3,4);
-insert into test_connect_by values ( 2,5);
-
-
-SELECT  level,parent_1,connect_by_root parent_1,child_1 from test_connect_by 
- CONNECT BY PRIOR  child_1= parent_1 ;
-```
+## Hierarchical Query
 
 ```sql
 CREATE TABLE corporate_slaves(
@@ -64,12 +46,101 @@ FROM
   corporate_slaves t22
 WHERE t11.slave_id1=t22.supervisor_id (+);
 ```
-----
 
-#### Database Video Lecture
-----
-+ [Database Stanford Dbclass](https://www.youtube.com/playlist?list=PL6hGtHedy2Z4EkgY76QOcueU8lAC4o6c3)
-+ [18 Essential SQL Interview Questions (Toptal)](http://www.toptal.com/sql/interview-questions)
+``` sql
+drop table test_connect_by;
+
+create table test_connect_by (
+  parent_1     number,
+  child_1      number
+);
+
+insert into test_connect_by values (1,2);
+insert into test_connect_by values ( 2,3);
+insert into test_connect_by values ( 3,4);
+insert into test_connect_by values ( 2,5);
+
+
+SELECT  level,parent_1,connect_by_root parent_1,child_1 from test_connect_by 
+ CONNECT BY PRIOR  child_1= parent_1 ;
+```
+
+##### Reference
+
++ http://www.cs.duke.edu/courses/fall04/cps116/lectures/11-recursion.pdf
+
++ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.367.6352&rep=rep1&type=pdf
+
++ http://philip.greenspun.com/sql/
+
+
+## [Lecture-06-04: Subquery in where clause ](https://www.youtube.com/watch?v=IJPXosPGLTU&index=13&list=PL6hGtHedy2Z4EkgY76QOcueU8lAC4o6c3)
+
+```sql
+SELECT sid,
+       sname
+FROM student
+WHERE sid IN
+    (SELECT sid
+     FROM Apply
+     WHERE major='CS');
+```
++ Same query can be written using join condition :-
+
+```sql
+SELECT student.sid,
+       sname
+FROM student,
+     apply
+WHERE student.sid = apply.sid
+  AND major = 'CS'
+```
++ It will not return distinct record, so will have to add `distinct` operator
+
++ Duplicate may impact the result set when we use aggregate function like `avg`
+
+#### corelate subquery in where clause
+
+```sql
+SELECT cName,
+       STATE
+FROM Colleage cq
+WHERE EXISTS
+    (SELECT *
+     FROM college c2
+     WHERE c2.STATE = c1.STATE
+       AND c1.cname <> c2.cname)
+```
++ maximum enrollment without using `max` function
+
+```sql
+SELECT sNmae
+FROM college c1
+WHERE NOT EXISTS
+    (SELECT *
+     FROM college c2
+     WHERE c2.enrollmnet > c1.enrollmnet);
+```
++ using join
+
+```sql
+SELECT sq.sNmae,
+       s1.gpa
+FROM student s1,
+     student s2
+WHERE s1.gpa > s2.gpa;
+```
++ It does not work as expected, because it is checking for some (`any` operator) not `all` operator
+
+```sql
+SELECT sname,
+       gpa
+FROM student
+WHERE gpa >= ALL
+    (SELECT gpa
+     FROM student)
+```
++ `any/all` operator can be written `exist` or `not exist` operator. Tricky operator, so analyse query before using it.
 
 #### Bitmap Index
 ----
@@ -154,73 +225,3 @@ WHERE t11.slave_id1=t22.supervisor_id (+);
 + [Oracle 11G PLSQL Part 5 Working with Functions](https://www.youtube.com/watch?v=-oSqJV8QNDE)
 + [Common Mistakes in Oracle PL/SQL Programming](https://www.youtube.com/watch?v=ecNP8KBX_sc)
 
-
------
-
-## [Lecture-06-04: Subquery in where clause ](https://www.youtube.com/watch?v=IJPXosPGLTU&index=13&list=PL6hGtHedy2Z4EkgY76QOcueU8lAC4o6c3)
-
-```sql
-SELECT sid,
-       sname
-FROM student
-WHERE sid IN
-    (SELECT sid
-     FROM Apply
-     WHERE major='CS');
-```
-+ Same query can be written using join condition :-
-
-```sql
-SELECT student.sid,
-       sname
-FROM student,
-     apply
-WHERE student.sid = apply.sid
-  AND major = 'CS'
-```
-+ It will not return distinct record, so will have to add `distinct` operator
-
-+ Duplicate may impact the result set when we use aggregate function like `avg`
-
-#### corelate subquery in where clause
-
-```sql
-SELECT cName,
-       STATE
-FROM Colleage cq
-WHERE EXISTS
-    (SELECT *
-     FROM college c2
-     WHERE c2.STATE = c1.STATE
-       AND c1.cname <> c2.cname)
-```
-+ maximum enrollment without using `max` function
-
-```sql
-SELECT sNmae
-FROM college c1
-WHERE NOT EXISTS
-    (SELECT *
-     FROM college c2
-     WHERE c2.enrollmnet > c1.enrollmnet);
-```
-+ using join
-
-```sql
-SELECT sq.sNmae,
-       s1.gpa
-FROM student s1,
-     student s2
-WHERE s1.gpa > s2.gpa;
-```
-+ It does not work as expected, because it is checking for some (`any` operator) not `all` operator
-
-```sql
-SELECT sname,
-       gpa
-FROM student
-WHERE gpa >= ALL
-    (SELECT gpa
-     FROM student)
-```
-+ `any/all` operator can be written `exist` or `not exist` operator. Tricky operator, so analyse query before using it.
