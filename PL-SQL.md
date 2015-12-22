@@ -47,3 +47,38 @@ END;
 / 
 
 ```
+
+
+```plsql
+set serveroutput on
+declare
+  l_name varchar(100);
+begin
+  select KP_NAME into l_name from KP where KP_PK=4737;
+  dbms_output.put_line('l_name : ' || l_name);
+end;
+/
+```
+
+```plsql
+set serveroutput on
+declare
+  l_name KP.KP_NAME%TYPE;
+begin
+  select KP_NAME into l_name from KP where KP_PK=4737;
+  dbms_output.put_line('l_name : ' || l_name);
+end;
+/
+```
+
+```plsql
+set serveroutput on
+declare
+  l_name KP%rowtype;
+begin
+  select * into l_name from KP where KP_PK=4737;
+  dbms_output.put_line('l_name : ' || l_name.KP_NAME);
+  dbms_output.put_line('l_pk : ' || l_name.KP_PK);
+end;
+/
+```
