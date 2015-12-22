@@ -100,3 +100,34 @@ BEGIN
   END LOOP;
 END;
 /
+```
+
+```plsql
+SET serveroutput ON;
+DECLARE
+  CURSOR KP_cur
+  is
+    SELECT * FROM KP;
+  KP_rec KP_cur%rowtype;
+   -- user defined exception
+   ex_invalid_id  EXCEPTION;
+begin
+  raise ex_invalid_id;
+  OPEN KP_cur;
+  LOOP
+    FETCH KP_cur INTO KP_rec;
+    EXIT
+  when KP_cur%notfound;
+    --dbms_output.put_line(KP_rec.txt_namownaccount || ' ' || KP_rec.nbr_ownaccount);
+  END LOOP;
+  
+  EXCEPTION
+   WHEN no_data_found THEN
+      dbms_output.put_line('No such customer!');
+    when ex_invalid_id then
+      dbms_output.put_line('No such ex_invalid_id!');
+   when others then
+      dbms_output.put_line('Error!'); 
+END;
+/
+```
