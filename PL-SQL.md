@@ -118,7 +118,8 @@ begin
     FETCH KP_cur INTO KP_rec;
     EXIT
   when KP_cur%notfound;
-    --dbms_output.put_line(KP_rec.txt_namownaccount || ' ' || KP_rec.nbr_ownaccount);
+    --dbms_output.put_line(KP_rec.txt_namownaccount 
+--|| ' ' || KP_rec.nbr_ownaccount);
   END LOOP;
   
   EXCEPTION
