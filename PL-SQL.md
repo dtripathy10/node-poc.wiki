@@ -82,3 +82,21 @@ begin
 end;
 /
 ```
+
+```plsql
+SET serveroutput ON
+DECLARE
+  CURSOR KP_cur
+  is
+    SELECT * FROM KP  where KP_PK in (4737,4738,4739);
+  KP_rec KP_cur%rowtype;
+BEGIN
+  OPEN KP_cur;
+  LOOP
+    FETCH KP_cur INTO KP_rec ;
+    EXIT
+  WHEN KP_cur%notfound;
+    dbms_output.put_line(KP_rec.Name|| ' ' || KP_rec.PK);
+  END LOOP;
+END;
+/
