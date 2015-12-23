@@ -2,6 +2,7 @@
 
 + [PL/SQL Tutorial - Tutorialspoint](http://www.tutorialspoint.com/plsql/)
 
++ [PL/SQL - Wikipedia](https://en.wikipedia.org/wiki/PL/SQL)
 
 ```plsql
 SET serveroutput ON;
