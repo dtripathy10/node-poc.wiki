@@ -132,7 +132,7 @@ begin
 END;
 /
 ```
-
+```plsql
 SET serveroutput ON;
 CREATE OR REPLACE
 PROCEDURE abc(
@@ -151,6 +151,8 @@ BEGIN
   END IF;
 END;
 /
+```
+```plsql
 SET serveroutput ON;
 DECLARE
   a NUMBER;
@@ -164,3 +166,4 @@ BEGIN
   dbms_output.put_line(' Minimum of (23, 45) : ' || c);
 END;
 /
+```
