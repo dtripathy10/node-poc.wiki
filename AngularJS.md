@@ -1,3 +1,10 @@
+## Directive
+
++ [Keynote: Inside The AngularJS Directive Compiler](https://www.youtube.com/watch?v=TUYnK3PKpsw)
+
++ [A Practical Guide to AngularJS Directives](http://www.sitepoint.com/practical-guide-angularjs-directives/)
+
+----
 + https://github.com/curran/screencasts/tree/gh-pages/introToAngular
 
 + https://github.com/jakemmarsh/angularjs-gulp-browserify-boilerplate
