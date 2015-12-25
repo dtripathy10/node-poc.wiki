@@ -4,6 +4,12 @@
 
 + [A Practical Guide to AngularJS Directives](http://www.sitepoint.com/practical-guide-angularjs-directives/)
 
++ [The Hitchhiker’s Guide to the Directive](https://amitgharat.wordpress.com/2013/06/08/the-hitchhikers-guide-to-the-directive/)
+
++ [Angular service or factory?](http://iffycan.blogspot.in/2013/05/angular-service-or-factory.html)
+
++ [How to master AngularJS? - Stackoverflow](http://stackoverflow.com/questions/14333857/how-to-master-angularjs)
+
 ----
 + https://github.com/curran/screencasts/tree/gh-pages/introToAngular
 
