@@ -6,10 +6,11 @@
  
  + https://github.com/mochajs/mocha/wiki
  
- + https://www.youtube.com/watch?v=Q8Jl85FJz4E&list=PLw5h0DiJ-9PAdZwGJCYb7a9P2mJHayQQ3 
+ + https://www.youtube.com/watch?v=Q8Jl85FJz4E&list=PLw5h0DiJ-9PAdZwGJCYb7a9P2mJHayQQ3
 
-###### chaijs
- + http://chaijs.com/
+ + [expect.js](https://github.com/Automattic/expect.js)
+
+ + [chaijs](http://chaijs.com/)
  
 ###### Selenium
 + https://github.com/vvo/selenium-standalone
