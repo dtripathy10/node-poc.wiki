@@ -30,3 +30,8 @@
 + http://www.sitepoint.com/testing-javascript-jasmine-travis-karma/ 
 
 + http://www.tuesdaydeveloper.com/2013/06/angularjs-testing-with-karma-and-jasmine/
+
+
++ [Adding Utility method in Angular](http://mohammedlakkadshaw.com/blog/AngularJS_Underscore_ultimate_web_development.html#.VoO2qrZ94rg)
+
++ [Create a module in Angular](http://stackoverflow.com/questions/19109291/how-do-i-write-a-custom-module-for-angularjs)
