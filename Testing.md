@@ -61,3 +61,5 @@
 + [Testing Angular Apps End-to-End with Protractor](http://product.moveline.com/testing-angular-apps-end-to-end-with-protractor.html)
 
 + [Testing with Protractor - Daniela Green](https://www.youtube.com/watch?v=iZjjb2xS-Ww)
+
++ [Julie Ralph End to End Angular Testing with Protractor](https://www.youtube.com/watch?v=aQipuiTcn3U)
