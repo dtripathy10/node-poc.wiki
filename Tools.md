@@ -10,6 +10,8 @@
 
 +  http://yeoman.io/learning/
 
++ [GENERATE A GENERATOR](http://stephenplusplus.github.io/yeoman.io/generators.html)
+
 ###### npm
 + https://www.npmjs.com/
 
