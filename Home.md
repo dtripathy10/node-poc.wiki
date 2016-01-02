@@ -1,6 +1,6 @@
 ## About
 
-I started using nodejs platform in late November, 2015 while working as a freelancer on [up-work](https://www.upwork.com/freelancers/~01d9b5939e81aef553). Collected list of reference material while learning nodejs platform.
+I started working on nodejs platform in late November, 2015 while working as a freelancer on [up-work](https://www.upwork.com/freelancers/~01d9b5939e81aef553). Collected list of reference material while learning nodejs platform.
 
 ## Nodejs Platform
 
