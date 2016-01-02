@@ -1,4 +1,47 @@
-Welcome to my Reference Notes!!!
+## About
+
+I started using nodejs platform in late November, 2015 while working as a freelancer on up-work. Collected list of reference material while learning nodejs platform.
+
+## Nodejs Platform
+
++ [JavaScript](../JavaScript)
+
++ [ECMAScript-6](../ECMAScript-6)
+
++ [NodeJS-Tutorial](../NodeJS-Tutorial)
+
+## Backend Technology
+
++ [Web-Framework](../Web-Framework)
+
++ [API](../API)
+
++ [Cloud-API](../Cloud-API)
+
++ [CMS](../CMS)
+
++ [Cross-Cutting-Concern](../Cross-Cutting-Concern)
+
++ [Scaling](../Scaling)
+
++ [Scheduler](../Scheduler)
+
+
+## Frontend Basic
+
++ [CSS](../CSS)
+
+
+## Frontend Framework
+
++ [AngularJS](../AngularJS)
+
++ [Ember.js](../Ember.js)
+
++ [React-JS](../React-JS)
+
+
+## Development Methodology
 
 + [Tools](../Tools)
 
@@ -8,59 +51,33 @@ Welcome to my Reference Notes!!!
 
 + [Blog](../Blog)
 
+## Devops
+
 + [Devops - Docker](../Docker)
 
-+ [UI-Architecture]()
+## Theory
 
-----
-
-+ [AngularJS]()
-
-+ [Ember.js]()
-
-+ [React-JS]()
-
-----
-
-
-+ [API]()
-
-+ [Cloud-API]()
-
-+ [CMS]()
-
-+ [Cross-Cutting-Concern]()
-
-+ [CSS]()
-
-+ [Database-Stanford]()
-
-+ [Database]()
++ [UI-Architecture](../UI-Architecture)
 
 + [Distributed-System-Design]()
 
-+ [ECMAScript-6]()
 
-+ [Java-Technology-Video-Lecture]()
+## Past Technology Experienced
 
-+ [JavaEE---Webshere-Application-Server]()
++ [PHP](../PHP)
 
-+ [JavaScript]()
++ [Java-Technology-Video-Lecture](../Java-Technology-Video-Lecture)
 
-+ [NodeJS-Tutorial]()
++ [JavaEE---Webshere-Application-Server](../JavaEE---Webshere-Application-Server)
 
-+ [NULLS-in-SQL]()
++ [Security-in-Java-Application](../Security-in-Java-Application)
 
-+ [PHP]()
++ [Database-Stanford](../Database-Stanford)
 
-+ [PL-SQL]()
++ [Database](../Database)
 
-+ [Scaling]()
++ [NULLS-in-SQL](../NULLS-in-SQL)
 
-+ [Scheduler]()
++ [PL-SQL](../PL-SQL)
 
-+ [Security-in-Java-Application]()
 
-+ [Web-Framework]()
-
-+ [Working-Effectively-with-Legacy-Code]()
