@@ -37,3 +37,5 @@
 + :+1: [Create a module in Angular](http://stackoverflow.com/questions/19109291/how-do-i-write-a-custom-module-for-angularjs)
 
 + :+1: [Angularjs Internals in Depth](http://www.smashingmagazine.com/2015/01/angularjs-internals-in-depth/)
+
++ :+1: [Techniques for authentication in AngularJS applications](https://medium.com/opinionated-angularjs/techniques-for-authentication-in-angularjs-applications-7bbf0346acec#.e7g4m19ga)
