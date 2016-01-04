@@ -69,10 +69,54 @@ function MyCtrl($scope, helloWorld, helloWorldFromFactory, helloWorldFromService
         helloWorldFromService.sayHello()];
 }
 ```
+
+```html
+<div ng-app="myApp" ng-controller="myCtrl">
+    <div test1 test2> </div>
+</div>
+```
+
+```js
+var myApp = angular.module('myApp', []);
+myApp.factory('aProvider', function() {
+   console.log("factory");
+});
+
+myApp.directive("test1", function() {
+    console.log("directive setup");
+    return {
+        compile: function() {console.log("directive compile");}
+    }
+});
+
+myApp.directive("test2", function() {
+    return {
+        link: function() {console.log("directive link");}
+    }
+});
+
+myApp.run(function() {
+    console.log("app run");
+});
+
+myApp.config( function() {
+    console.log("app config");
+});
+
+myApp.controller('myCtrl', function($scope) {
+    console.log("app controller");
+});
+
+
+```
 ##### Reference
 + [Difference between Service, Factory and Provider in AngularJS](https://gist.github.com/Mithrandir0x/3639232)
 
 + [Service vs Factory - Once and for all](http://blog.thoughtram.io/angular/2015/07/07/service-vs-factory-once-and-for-all.html)
+
++ [AngularJS app.run() documentation?](http://stackoverflow.com/questions/20663076/angularjs-app-run-documentation)
+
++ [AngularJS Providers Explained](https://gist.github.com/demisx/9605099)
 
 
 ## AngularJS watch
