@@ -31,6 +31,7 @@
 
 + http://www.tuesdaydeveloper.com/2013/06/angularjs-testing-with-karma-and-jasmine/
 
++ https://github.com/krosti/angularjs-q-a
 
 + :+1:  [Adding Utility method in Angular](http://mohammedlakkadshaw.com/blog/AngularJS_Underscore_ultimate_web_development.html#.VoO2qrZ94rg)
 
