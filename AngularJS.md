@@ -35,3 +35,5 @@
 + :+1:  [Adding Utility method in Angular](http://mohammedlakkadshaw.com/blog/AngularJS_Underscore_ultimate_web_development.html#.VoO2qrZ94rg)
 
 + :+1: [Create a module in Angular](http://stackoverflow.com/questions/19109291/how-do-i-write-a-custom-module-for-angularjs)
+
++ :+1: [Angularjs Internals in Depth](http://www.smashingmagazine.com/2015/01/angularjs-internals-in-depth/)
