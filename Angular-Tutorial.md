@@ -1,3 +1,9 @@
+## Video Lecture
+
++ [An Introduction to AngularJS](https://www.youtube.com/watch?v=N8ZH_UYgt-E)
+
+
+
 ## Difference between Service, Factory and Provider in AngularJS
 
 ```html
