@@ -1,7 +1,79 @@
 ## Difference between Service, Factory and Provider in AngularJS
 
+```html
+<div ng-app="myApp">
+  <div ng-controller="MyCtrl">
+     <ul>
+    <li ng-repeat="x in hellos">
+      {{ x }}
+    </li>
+  </ul>
+  </div>
+</div>
+```
+
+```js
+var myApp = angular.module('myApp', []);
+
+//service style, probably the simplest one
+myApp.service('helloWorldFromService', function() {
+    this.sayHello = function() {
+        return "Hello, World!"
+    };
+});
+
+//factory style, more involved but more sophisticated
+myApp.factory('helloWorldFromFactory', function() {
+    return {
+        sayHello: function() {
+            return "Hello, World!"
+        }
+    };
+});
+
+//provider style, full blown, configurable version     
+myApp.provider('helloWorld', function() {
+    // In the provider function, you cannot inject any
+    // service or factory. This can only be done at the
+    // "$get" method.
+
+    this.name = 'Default';
+
+    this.$get = function() {
+        var name = this.name;
+        return {
+            sayHello: function() {
+                return "Hello, " + name + "!"
+            }
+        }
+    };
+
+    this.setName = function(name) {
+        this.name = name;
+    };
+});
+
+
+//hey, we can configure a provider!            
+myApp.config(function(helloWorldProvider){
+		console.log("helloWorldProvider>>");
+    helloWorldProvider.setName('World');
+});
+
+
+function MyCtrl($scope, helloWorld, helloWorldFromFactory, helloWorldFromService) {
+    
+    $scope.hellos = [
+        helloWorld.sayHello(),
+        helloWorldFromFactory.sayHello(),
+        helloWorldFromService.sayHello()];
+}
+```
 ##### Reference
 + [Difference between Service, Factory and Provider in AngularJS](https://gist.github.com/Mithrandir0x/3639232)
+
++ [Service vs Factory - Once and for all](http://blog.thoughtram.io/angular/2015/07/07/service-vs-factory-once-and-for-all.html)
+
 
 ## AngularJS watch
 ```html
