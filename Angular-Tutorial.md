@@ -4,7 +4,11 @@
 
 + [John Papa - 10 AngularJS Patterns - Code on the Beach 2014](https://www.youtube.com/watch?v=UlvCbnKAH3g)
 
++ [Writing a Massive Angular App at Google NG Conf](https://www.youtube.com/watch?v=62RvRQuMVyg)
 
++ [AngularJS Fundamentals In 60-ish Minutes](https://www.youtube.com/watch?v=i9MHigUZKEM)
+
++ [Re-Imagining the Browser with AngularJS](https://www.youtube.com/watch?v=ersEb9vTX3Y)
 
 ## Difference between Service, Factory and Provider in AngularJS
 
