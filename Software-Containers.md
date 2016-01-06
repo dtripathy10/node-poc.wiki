@@ -28,9 +28,12 @@
 
 + [3 hours to Docker fundamentals: Jumpstart your Docker knowledge](https://www.youtube.com/watch?v=ddhU3NMrhX4)
 
-
 + [Deploying a Scalable Node.js Application with Docker](https://www.youtube.com/watch?v=uhNpSWI8MTM)
 
 + https://github.com/InconceivableDuck/Nodevember
 
 + [The painful journey of painless deployments](https://www.airpair.com/docker/posts/the-painful-journey-of-painless-deployments)
+
+## Others
+
++ [Arun Gupta: Package your Java applications using Docker and Kubernetes](https://www.youtube.com/watch?v=R2nj1vRjLwE)
