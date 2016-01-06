@@ -58,7 +58,7 @@ I started working on nodejs platform in late November, 2015 while working as a f
 
 ## Devops
 
-+ [Devops - Docker](../Docker)
++ [Devops](../Devops)
 
 ## Theory
 
