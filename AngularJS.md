@@ -1,3 +1,6 @@
+## Tutorial
++ [AngularJS Tutorial](../AngularJS-Tutorial)
+
 ## Project Structure
 + https://scotch.io/tutorials/angularjs-best-practices-directory-structure
 
