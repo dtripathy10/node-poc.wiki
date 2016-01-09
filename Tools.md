@@ -26,6 +26,21 @@
 
 + http://blog.teamtreehouse.com/getting-started-bower
 
+###### Module Bundler
+
++ [webpack](https://webpack.github.io/)
+
++ [browserify](http://browserify.org/)
+
++ [Browserify by David Jsa](https://www.youtube.com/watch?v=uxC-FV3_AUM)
+
++ [Packaging CommonJS for the Browser: WebPack & Browserify – David Mason](https://www.youtube.com/watch?v=qYgIB_A-NII&index=4&list=PLw5h0DiJ-9PBiMeiBslHBZr2xUpx1aAUE)
+
++ [Getting Started with webpack](https://www.youtube.com/watch?v=TaWKUpahFZM)
+
++ [Advanced Webpack](https://www.youtube.com/watch?v=MzVFrIAwwS8)
+
++ [Browserify VS Webpack - JS Drama](http://blog.namangoel.com/browserify-vs-webpack-js-drama)
 
 ###### Developemnt Enviroment
 + install iterm2
@@ -45,11 +60,4 @@
 
 + http://start.jcolemorrison.com/how-i-setup-angular-node-projects/ 
 
-###### Others
-+ http://tooling.github.io/book-of-modern-frontend-tooling/index.html
 
-+  https://www.airpair.com/node.js/posts/top-10-mistakes-node-developers-make
-
-+ [webpack](https://webpack.github.io/)
-
-+ [browserify](http://browserify.org/)
