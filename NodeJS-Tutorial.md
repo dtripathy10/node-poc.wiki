@@ -9,3 +9,5 @@
 + [Modules](https://nodejs.org/api/modules.html#loading_from_node_modules_Folders)
 
 + [Module Export](http://www.2ality.com/2015/07/es6-module-exports.html)
+
++ [EventEmitters in Node.js](https://www.youtube.com/watch?v=X82x4MegEaQ)
