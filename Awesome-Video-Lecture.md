@@ -3,3 +3,7 @@
 + [Philip Roberts: What the heck is the event loop anyway? | JSConf EU 2014](https://www.youtube.com/watch?v=8aGhZQkoFbQ)
 
 + [Inside Javascript Execution - Fluent 2014](https://www.youtube.com/watch?v=PxoghUpvLTE)
+
++ [03 Creating A Scalable JavaScript Application Architecture Nicholas Zakas](https://www.youtube.com/watch?v=b5pFv9NB9fs)
+
++ [Paul Irish on Web Application Development Workflow](https://www.youtube.com/watch?v=vDbbz-BdyYc)
