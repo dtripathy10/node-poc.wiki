@@ -4,45 +4,13 @@ I started working on nodejs platform in late November, 2015 while working as a f
 
 ## Video
 
-+ [Awesome-Video-Lecture](Awesome-Video-Lecture)
++ :100:[Awesome-Video-Lecture](Awesome-Video-Lecture)
 
 ## Nodejs Platform
 
 + :100:[JavaScript](JavaScript)
 
 + :100:[NodeJS-Tutorial](NodeJS-Tutorial)
-
-## Backend Technology
-
-+ [Web-Framework](Web-Framework)
-
-+ [API](API)
-
-+ [Cloud-API](Cloud-API)
-
-+ [CMS](CMS)
-
-+ [Cross-Cutting-Concern](Cross-Cutting-Concern)
-
-+ [Scaling](Scaling)
-
-+ [Scheduler](Scheduler)
-
-+ [Web-Crawler](Web-Crawler)
-
-## Frontend Basic
-
-+ [CSS](CSS)
-
-+ [Frontend-API](Frontend-API)
-
-## Frontend Framework
-
-+ :100: [AngularJS](AngularJS)
-
-+ [Ember.js](Ember.js)
-
-+ [React-JS](React-JS)
 
 ## Development Methodology
 
@@ -58,6 +26,37 @@ I started working on nodejs platform in late November, 2015 while working as a f
 
 + :100:[Blog](Blog)
 
+## Backend Technology
+
++ :100:[Web-Framework](Web-Framework)
+
++ :100:[API](API)
+
++ :100:[Cloud-API](Cloud-API)
+
++ :100:[CMS](CMS)
+
++ :100:[Cross-Cutting-Concern](Cross-Cutting-Concern)
+
++ :100:[Scaling](Scaling)
+
++ :100:[Scheduler](Scheduler)
+
++ :100:[Web-Crawler](Web-Crawler)
+
+## Frontend Basic
+
++ [CSS](CSS)
+
++ [Frontend-API](Frontend-API)
+
+## Frontend Framework
+
++ :100: [AngularJS](AngularJS)
+
++ [Ember.js](Ember.js)
+
++ [React-JS](React-JS)
 
 ## Theory
 
