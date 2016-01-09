@@ -21,15 +21,6 @@
 + [The Case Against Ember's Controllers](http://gregbabiars.com/case-against-ember-controllers/)
 
 
-#### Frameworks/Libraries/APIs
-----
-
-###### Sails.js
-+ http://code.tutsplus.com/tutorials/introduction-to-sailsjs--net-35390
-
-+ https://scotch.io/tutorials/build-a-todo-app-using-sailsjs-and-angularjs
-
-+ http://sailsjs.org/get-started
 
 ###### EmberJS
 + http://emberjs.com/
@@ -67,8 +58,6 @@
 + https://scotch.io/tutorials/how-to-deploy-a-node-js-app-to-heroku
 
 + http://todomvc.com/
-
-+ https://www.meteor.com/
 
 + http://ionicframework.com/
 
