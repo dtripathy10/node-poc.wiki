@@ -8,11 +8,9 @@ I started working on nodejs platform in late November, 2015 while working as a f
 
 ## Nodejs Platform
 
-+ [JavaScript](JavaScript)
++ :100:[JavaScript](JavaScript)
 
-+ [ECMAScript-6](ECMAScript-6)
-
-+ [NodeJS-Tutorial](NodeJS-Tutorial)
++ :100:[NodeJS-Tutorial](NodeJS-Tutorial)
 
 ## Backend Technology
 
