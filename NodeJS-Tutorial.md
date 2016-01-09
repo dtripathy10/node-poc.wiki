@@ -1,8 +1,11 @@
++ [Node.js Addons](https://nodejs.org/api/addons.html)
+
++ [Node.js IN ACTION](http://easywebtech.net/download/tech/books/javascript/Nodejs%20in%20Action.pdf)
+
++ [Node.js - DZone](https://dzone.com/refcardz/nodejs#refcard-download-social-buttons-display)
+
++ [understanding-the-node-js-event-loop](http://blog.mixu.net/2011/02/01/understanding-the-node-js-event-loop/)
+
 + [Modules](https://nodejs.org/api/modules.html#loading_from_node_modules_Folders)
 
 + [Module Export](http://www.2ality.com/2015/07/es6-module-exports.html)
-
-
-## Testing
-
-+ [How to Unit Test Private Functions in JavaScript](http://philipwalton.com/articles/how-to-unit-test-private-functions-in-javascript/)
