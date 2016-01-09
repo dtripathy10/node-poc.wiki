@@ -1,3 +1,5 @@
++ https://github.com/angular-fullstack/generator-angular-fullstack
+
 ## Directive
 
 + [Keynote: Inside The AngularJS Directive Compiler](https://www.youtube.com/watch?v=TUYnK3PKpsw)
