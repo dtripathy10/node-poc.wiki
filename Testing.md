@@ -1,3 +1,6 @@
+## Concept
+
++ [How to Unit Test Private Functions in JavaScript](http://philipwalton.com/articles/how-to-unit-test-private-functions-in-javascript/)
 
 ###### Mochajs
  + https://mochajs.org/
