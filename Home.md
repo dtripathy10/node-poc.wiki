@@ -40,7 +40,7 @@ I started working on nodejs platform in late November, 2015 while working as a f
 
 ## Frontend Framework
 
-+ [AngularJS](AngularJS)
++ :100: [AngularJS](AngularJS)
 
 + [Ember.js](Ember.js)
 
@@ -48,17 +48,16 @@ I started working on nodejs platform in late November, 2015 while working as a f
 
 ## Development Methodology
 
-+ [Tools](Tools)
++ :100:[Tools](Tools)
 
-+ [Testing](Testing)
++ :100:[Testing](Testing)
 
-+ [Project-Management](Project-Management)
++ :100:[Cloud Deployment](Cloud-Deployment)
 
-+ [Blog](Blog)
++ :100:[Project-Management](Project-Management)
 
-## Devops
++ :100:[Blog](Blog)
 
-+ [Devops](Devops)
 
 ## Theory
 
@@ -84,5 +83,4 @@ I started working on nodejs platform in late November, 2015 while working as a f
 + [NULLS-in-SQL](NULLS-in-SQL)
 
 + [PL-SQL](PL-SQL)
-
 
