@@ -1,3 +1,4 @@
++ [Ember Reading Group](https://github.com/foraker/ember-reading-group)
 
 + [Ember Services Tutorial](http://www.programwitherik.com/ember-services-tutorial/)
 
@@ -72,7 +73,6 @@
 + http://ionicframework.com/
 
 + https://smacss.com/book/type-state
-
 
 
 
