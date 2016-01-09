@@ -49,15 +49,4 @@
 
 + http://coolestguidesontheplanet.com/make-an-alias-in-bash-shell-in-os-x-terminal/
 
-###### Project Structure
-+ https://scotch.io/tutorials/angularjs-best-practices-directory-structure
-
-+ https://github.com/JeremyMorgan/Angular-Kickstart 
-
-+ https://github.com/mgechev/angularjs-style-guide 
-
-+ https://scotch.io/tutorials/node-and-angular-to-do-app-application-organization-and-structure 
-
-+ http://start.jcolemorrison.com/how-i-setup-angular-node-projects/ 
-
 
