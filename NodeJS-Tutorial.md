@@ -11,3 +11,5 @@
 + [Module Export](http://www.2ality.com/2015/07/es6-module-exports.html)
 
 + [EventEmitters in Node.js](https://www.youtube.com/watch?v=X82x4MegEaQ)
+
++ [node-inspector](https://github.com/node-inspector/node-inspector)
