@@ -13,3 +13,5 @@
 + [EventEmitters in Node.js](https://www.youtube.com/watch?v=X82x4MegEaQ)
 
 + [node-inspector](https://github.com/node-inspector/node-inspector)
+
++ [Taming the asynchronous beast with ES7 ](http://pouchdb.com/2015/03/05/taming-the-async-beast-with-es7.html)
