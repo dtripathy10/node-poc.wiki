@@ -142,6 +142,13 @@ WHERE gpa >= ALL
 ```
 + `any/all` operator can be written `exist` or `not exist` operator. Tricky operator, so analyse query before using it.
 
+
+```sql
+with test1 as (select * from app_user where id<3),
+test2 as (select * from app_user where id > 1)
+select * from test1 union all select * from test2;
+```
+
 ## Oracle PL/SQL
 
 + http://infolab.stanford.edu/~ullman/fcdb/oracle/or-plsql.html
@@ -173,7 +180,7 @@ WHERE gpa >= ALL
 
 #### Oracle
 ----
-+ [Oracle - Analytic Function](../Oracle---Analytic-Function)
++ [Oracle - Analytic Function](Oracle---Analytic-Function)
 
 #### Query Processor
 ----
