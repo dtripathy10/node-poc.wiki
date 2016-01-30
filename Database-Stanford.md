@@ -173,7 +173,7 @@ WHERE gpa >= ALL
 
 #### Oracle
 ----
-+ [Analytic functions by Example](http://www.orafaq.com/node/55)
++ [Oracle - Analytic Function](../Oracle---Analytic-Function)
 
 #### Query Processor
 ----
