@@ -169,14 +169,6 @@ select * from test1 union all select * from test2;
 
 + [PL/SQL - TutorialsPont](http://www.tutorialspoint.com/plsql/plsql_arrays.htm)
 
-#### Bitmap Index
-----
-+ [Why do we need Bit Map Index](https://www.youtube.com/watch?v=Qb7cmGBSHXo)
-+ [Bitmap_index - wiki](https://en.wikipedia.org/wiki/Bitmap_index)
-+ [Bitmap Index vs. B-tree Index: Which and When?](http://www.oracle.com/technetwork/articles/sharma-indexes-093638.html)
-+ [Oracle Bitmap Index Techniques](http://www.dba-oracle.com/oracle_tips_bitmapped_indexes.htm)
-+ [Multi-column BITMAP index vs. multiple BITMAP indices?](https://community.oracle.com/thread/2382512)
-
 
 #### Oracle
 
