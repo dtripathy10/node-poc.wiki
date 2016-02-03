@@ -6,3 +6,4 @@
 
 + [SVG, Use it Already](http://dbushell.com/2012/04/03/svg-use-it-already/)
 
++ [Responsive Images Done Right: A Guide To <picture> And srcset](https://www.smashingmagazine.com/2014/05/responsive-images-done-right-guide-picture-srcset/)
