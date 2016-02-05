@@ -1,3 +1,22 @@
+`Primitive Variable Declaration/Initialization`
+----
+```plsql
+SET SERVEROUTPUT ON
+
+DECLARE
+  A INTEGER;
+  B INTEGER  := 20;
+  C INTEGER;
+  
+BEGIN
+    
+    A := 10;
+    C := A + B;
+    DBMS_OUTPUT.PUT_LINE('Value of C' || C);
+END;
+/
+```
+
 `Goto Statement`
 ----
 ```plsql
