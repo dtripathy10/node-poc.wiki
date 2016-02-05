@@ -1,4 +1,4 @@
-`Primitive Variable Declaration/Initialization`
+`Variable Declaration/Initialization`
 ----
 ```plsql
 SET SERVEROUTPUT ON
