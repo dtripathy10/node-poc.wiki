@@ -68,6 +68,82 @@ BEGIN
 END;
 /
 ```
+
+`Procedure`
+----
+```plsql
+SET serveroutput ON;
+CREATE OR REPLACE
+PROCEDURE abc(
+    x IN NUMBER,
+    y IN NUMBER,
+    z OUT NUMBER)
+IS
+  l_salary INTEGER;
+BEGIN
+  l_salary:= 40;
+  dbms_output.put_line('l_salary : ' || l_salary);
+  IF x < y THEN
+    z := x;
+  ELSE
+    z:= y;
+  END IF;
+END;
+/
+
+SET serveroutput ON;
+DECLARE
+  a NUMBER;
+  b NUMBER;
+  c NUMBER;
+BEGIN
+  dbms_output.put_line('Procedure calling start --- ');
+  a:= 23;
+  b:= 45;
+  abc(a, b, c);
+  dbms_output.put_line(' Minimum of (23, 45) : ' || c);
+END;
+/
+```
+`Function`
+----
+```plsql
+SET serveroutput ON;
+create or replace
+FUNCTION  abcFunc(
+    x IN NUMBER,
+    y IN NUMBER,
+    z out number)
+RETURN number IS
+  l_salary INTEGER;
+BEGIN
+  l_salary:= 40;
+  dbms_output.put_line('l_salary : ' || l_salary);
+  IF x < y THEN
+    z := x;
+  ELSE
+    z:= y;
+  end if;
+  return l_salary;
+END;
+/
+
+SET serveroutput ON;
+DECLARE
+  a NUMBER;
+  b NUMBER;
+  c number;
+  c_return NUMBER;
+BEGIN
+  dbms_output.put_line('Procedure calling start --- ');
+  a:= 23;
+  b:= 45;
+  c_return:= abcFunc(a, b, c);
+  dbms_output.put_line(' Minimum of (23, 45) : ' || c);
+  dbms_output.put_line(' Minimum of (23, 45) : ' || c_return);
+END;
+```
+
 ## Reference
 
 + [PL/SQL Tutorial - Tutorialspoint](http://www.tutorialspoint.com/plsql/)
@@ -202,77 +278,4 @@ begin
       dbms_output.put_line('Error!'); 
 END;
 /
-```
-```plsql
-SET serveroutput ON;
-CREATE OR REPLACE
-PROCEDURE abc(
-    x IN NUMBER,
-    y IN NUMBER,
-    z OUT NUMBER)
-IS
-  l_salary INTEGER;
-BEGIN
-  l_salary:= 40;
-  dbms_output.put_line('l_salary : ' || l_salary);
-  IF x < y THEN
-    z := x;
-  ELSE
-    z:= y;
-  END IF;
-END;
-/
-```
-```plsql
-SET serveroutput ON;
-DECLARE
-  a NUMBER;
-  b NUMBER;
-  c NUMBER;
-BEGIN
-  dbms_output.put_line('Procedure calling start --- ');
-  a:= 23;
-  b:= 45;
-  abc(a, b, c);
-  dbms_output.put_line(' Minimum of (23, 45) : ' || c);
-END;
-/
-```
-
-```plsql
-SET serveroutput ON;
-create or replace
-FUNCTION  abcFunc(
-    x IN NUMBER,
-    y IN NUMBER,
-    z out number)
-RETURN number IS
-  l_salary INTEGER;
-BEGIN
-  l_salary:= 40;
-  dbms_output.put_line('l_salary : ' || l_salary);
-  IF x < y THEN
-    z := x;
-  ELSE
-    z:= y;
-  end if;
-  return l_salary;
-END;
-/
-```
-```plsql
-SET serveroutput ON;
-DECLARE
-  a NUMBER;
-  b NUMBER;
-  c number;
-  c_return NUMBER;
-BEGIN
-  dbms_output.put_line('Procedure calling start --- ');
-  a:= 23;
-  b:= 45;
-  c_return:= abcFunc(a, b, c);
-  dbms_output.put_line(' Minimum of (23, 45) : ' || c);
-  dbms_output.put_line(' Minimum of (23, 45) : ' || c_return);
-END;
 ```
