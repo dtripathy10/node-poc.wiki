@@ -56,6 +56,18 @@ END;
 /
 ```
 
+`Loop/Iteration`
+----
+```plsql
+SET SERVEROUTPUT ON
+BEGIN
+    
+  FOR CNTR IN 1..5 LOOP
+    DBMS_OUTPUT.PUT_LINE('Value of CNTR' || CNTR);
+  END LOOP;
+END;
+/
+```
 ## Reference
 
 + [PL/SQL Tutorial - Tutorialspoint](http://www.tutorialspoint.com/plsql/)
