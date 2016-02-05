@@ -1,3 +1,42 @@
+`Goto Statement`
+----
+```plsql
+SET SERVEROUTPUT ON
+
+BEGIN
+  IF 5 = 5 THEN
+    DBMS_OUTPUT.PUT_LINE('I am in IF block');
+    goto end_bl;
+  ELSIF 6 > 5 THEN
+    goto end_bl;
+    DBMS_OUTPUT.PUT_LINE('I am in ELIF block');
+  ELSE
+     DBMS_OUTPUT.PUT_LINE('I am in ELSE block');
+  END IF;
+  
+  <<end_bl>>
+   DBMS_OUTPUT.PUT_LINE('I Come to END >>>');
+  null;
+END;
+/
+```
+`Conditional Logic`
+----
+```plsql
+SET SERVEROUTPUT ON
+
+BEGIN
+  IF 5 <> 5 THEN
+    DBMS_OUTPUT.PUT_LINE('I am in IF block');
+  ELSIF 6 > 5 THEN
+    DBMS_OUTPUT.PUT_LINE('I am in ELIF block');
+  ELSE
+     DBMS_OUTPUT.PUT_LINE('I am in ELSE block');
+  END IF;
+END;
+/
+```
+
 ## Reference
 
 + [PL/SQL Tutorial - Tutorialspoint](http://www.tutorialspoint.com/plsql/)
