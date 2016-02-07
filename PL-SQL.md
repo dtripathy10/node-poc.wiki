@@ -221,13 +221,8 @@ BEGIN
 END;
 ```
 
-## Reference
-
-+ [PL/SQL Tutorial - Tutorialspoint](http://www.tutorialspoint.com/plsql/)
-
-+ [PL/SQL - Wikipedia](https://en.wikipedia.org/wiki/PL/SQL)
-
-
+`Cursor`
+----
 ```plsql
 SET serveroutput ON
 DECLARE
@@ -246,7 +241,8 @@ BEGIN
 END;
 /
 ```
-
+`Exception Handling`
+----
 ```plsql
 SET serveroutput ON;
 DECLARE
