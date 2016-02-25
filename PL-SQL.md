@@ -336,3 +336,17 @@ BEGIN
        || '     ' || COLLECTION_INSTANCE('2').T_NAME);
 END;
 ```
+
+`Dynamic SQL`
+----
+```plsql
+SET SERVEROUTPUT ON;
+DECLARE
+  L_SQL    VARCHAR2(100);
+  L_ENAME  ACCOUNTS.NBR_OWNACCOUNT%type;
+BEGIN
+  L_SQL := 'select gf from tt WHERE gf = :gf';
+  EXECUTE IMMEDIATE L_SQL INTO L_ENAME USING 4737;
+  DBMS_OUTPUT.PUT_LINE('Value of NNACCOUNT  ' || L_ENAME);
+END;
+```
