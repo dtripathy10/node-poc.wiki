@@ -149,27 +149,6 @@ test2 as (select * from app_user where id > 1)
 select * from test1 union all select * from test2;
 ```
 
-## Oracle PL/SQL
-
-+ http://infolab.stanford.edu/~ullman/fcdb/oracle/or-plsql.html
-
-+ https://web.stanford.edu/dept/itss/docs/oracle/10gR2/appdev.102/b14261/sqloperations.htm
-
-+ http://plsql-tutorial.com/index.htm
-
-+ [Oracle 11G PLSQL Part 3 PLSQL Variables](https://www.youtube.com/watch?v=Bx5fIyZFv-g)
-
-+ [Oracle 11G PLSQL Part 4 Working with Procedures](https://www.youtube.com/watch?v=HrbFUGZgfTE)
-
-+ [Oracle 11G PLSQL Part 5 Working with Functions](https://www.youtube.com/watch?v=-oSqJV8QNDE)
-
-+ [Common Mistakes in Oracle PL/SQL Programming](https://www.youtube.com/watch?v=ecNP8KBX_sc)
-
-+ [Oracle PL/SQL - Oresoft LWC](https://www.youtube.com/playlist?list=PL3245012E0631F7AE)
-
-+ [PL/SQL - TutorialsPont](http://www.tutorialspoint.com/plsql/plsql_arrays.htm)
-
-
 #### Oracle
 
 + [Oracle - Analytic Function](Oracle---Analytic-Function)
