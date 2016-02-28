@@ -77,11 +77,7 @@ I started working on nodejs platform in late November, 2015 while working as a f
 
 + [Security-in-Java-Application](Security-in-Java-Application)
 
-##### SQL
-
-+ [Database-Stanford](Database-Stanford)
-
-+ [PL-SQL](PL-SQL)
+##### [Database](Database-Stanford)
 
 ##### PHP
 
