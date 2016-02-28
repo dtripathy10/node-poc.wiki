@@ -81,8 +81,6 @@ I started working on nodejs platform in late November, 2015 while working as a f
 
 + [Database](Database)
 
-+ [NULLS-in-SQL](NULLS-in-SQL)
-
 + [PL-SQL](PL-SQL)
 
 ##### PHP
