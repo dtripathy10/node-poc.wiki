@@ -6,6 +6,15 @@
 
 + [18 Essential SQL Interview Questions (Toptal)](http://www.toptal.com/sql/interview-questions)
 
+
+#### Oracle
+
++ [Oracle - Analytic Function](Oracle---Analytic-Function)
+
++ [Oracle - Optimization](Oracle---Optimization)
+
++ [datetime function pdf](http://www-is.offis.uni-oldenburg.de/sqlkurs/sql/pdf/Les16.pdf)
+
 ## Hierarchical Query
 
 ```sql
@@ -148,26 +157,3 @@ with test1 as (select * from app_user where id<3),
 test2 as (select * from app_user where id > 1)
 select * from test1 union all select * from test2;
 ```
-
-#### Oracle
-
-+ [Oracle - Analytic Function](Oracle---Analytic-Function)
-
-+ [Oracle - Optimization](Oracle---Optimization)
-
-#### Timezone in oracle:
-
-+ [Oracle default_timezone & dbtimezone tips](http://dba-oracle.com/bk_oracle_timezone.htm)
-+ [Automating timestamps with a trigger](https://www.youtube.com/watch?v=Xh6__4y3i3I)
-+ [oracle date and time functions](https://www.youtube.com/watch?v=H18UWBoHhHY)
-+ [List of tz database time zones](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)
-+ [List of time zones by country](https://en.wikipedia.org/wiki/List_of_time_zones_by_country)
-+ [List of time zone abbreviations](https://en.wikipedia.org/wiki/List_of_time_zone_abbreviations)
-+ [Daylight saving time by country](https://en.wikipedia.org/wiki/Daylight_saving_time_by_country)
-+ [Daylight saving time](https://en.wikipedia.org/wiki/Daylight_saving_time)
-+ [Oracle Daylight Savings Time (DST) Date Conversion Tips](http://www.dba-oracle.com/t_oracle_daylight_saving_time_dst_date_conversion.htm)
-+ [Write Time Zone Aware Code in Oracle :](http://www.devx.com/dbzone/Article/30501/0/page/3)
-+ [datetime function ppt](http://www-is.offis.uni-oldenburg.de/sqlkurs/sql/pdf/Les16.pdf)
-+ [Oracle Datetime functions](http://www.w3resource.com/oracle/datetime-functions/)
-+ [Minimalistic Oracle](http://minimalistic-oracle.blogspot.in/2014/02/working-with-time-zone-information.html)
-
