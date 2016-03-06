@@ -17,6 +17,8 @@
 
 + [PL-SQL](PL-SQL)
 
++ [sqlplus](sqlplus)
+
 ## Hierarchical Query
 
 ```sql
