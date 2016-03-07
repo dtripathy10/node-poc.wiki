@@ -187,3 +187,60 @@ Whenever we don’t have a value,	we can put a NULL
     + TRUE =  1
 
 + If x= NULL then x=“Joe” is UNKNOWN
+
+
+
+```sql
+drop table test_123;
+create table test_123 (
+  id_nbr number,
+  name_txt varchar2(100),
+  id_group number,
+  amount number,
+	job_id number
+);
+
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(1,'E1',1,10,1);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(2,'E2',2,10,2);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(3,'E3',3,10,3);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(4,'E4',4,10,4);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(5,'E5',5,10,5);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(6,'E6',1,10,2);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(7,'E7',2,10,2);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(8,'E8',3,10,3);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(9,'E9',4,10,4);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(10,'E10',5,10,5);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(11,'E11',1,10,3);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(12,'E12',2,10,2);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(13,'E13',3,10,3);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(14,'E14',4,10,4);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(15,'E15',5,10,5);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(16,'E16',1,10,1);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(17,'E17',2,10,2);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(18,'E18',4,10,4);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(19,'E19',3,10,3);
+insert into test_123(id_nbr,name_txt,id_group,amount,job_id) values(20,'E20',5,10,5);
+
+SELECT id_group,
+  SUM(DECODE(job_id,1,11, 2,12, 3,13, 40)) sum_val
+FROM test_123
+GROUP BY id_group
+ORDER BY id_group;
+
+
+SELECT id_group,
+  SUM(
+  CASE job_id
+    WHEN 1
+      THEN 11
+    WHEN 2
+      THEN 12
+    WHEN 3
+      THEN 13
+    ELSE 40
+  END) sum_val
+FROM test_123
+GROUP BY id_group
+ORDER BY id_group;
+
+```
