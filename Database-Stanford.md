@@ -12,6 +12,10 @@
 
 + [How to perform FULL OUTER JOIN in ORACLE using '+' operator?](http://stackoverflow.com/questions/10500020/how-to-perform-full-outer-join-in-oracle-using-operator)
 
++ [Isolation (database systems)](https://en.wikipedia.org/wiki/Isolation_(database_systems))
+
++ [On Transaction Isolation Levels](http://www.oracle.com/technetwork/issue-archive/2010/10-jan/o65asktom-082389.html)
+
 #### Oracle
 
 + [Oracle - Analytic Function](Oracle---Analytic-Function)
