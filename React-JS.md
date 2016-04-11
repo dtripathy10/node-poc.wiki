@@ -29,3 +29,18 @@
 #### Integration
 
 + [reflux](https://github.com/reflux/refluxjs)
+
+
+#### Blogs
+
++ [Flux For Stupid People](http://blog.andrewray.me/flux-for-stupid-people/)
+
++ [ReactJS For Stupid People](http://blog.andrewray.me/reactjs-for-stupid-people/)
+
++ [flux docs](https://facebook.github.io/flux/docs/overview.html)
+
++ [Learning React.js: Getting Started and Concepts - 1](https://scotch.io/tutorials/learning-react-getting-started-and-concepts)
+
++ [Build A Real-Time Twitter Stream with Node and React.js - 2](https://scotch.io/tutorials/build-a-real-time-twitter-stream-with-node-and-react-js)
+
++ [Getting To Know Flux, the React.js Architecture - 3](https://scotch.io/tutorials/getting-to-know-flux-the-react-js-architecture)
