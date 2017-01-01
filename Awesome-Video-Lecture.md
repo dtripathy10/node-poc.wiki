@@ -24,6 +24,7 @@
 
 + [Best of Fluent 2012: Maintainable JavaScript](https://www.youtube.com/watch?v=c-kav7Tf834)
 
++ [John Resig: The DOM is a Mess](https://www.youtube.com/watch?v=dgI52y27O_I)
 
 ### KnockoutJS
 
