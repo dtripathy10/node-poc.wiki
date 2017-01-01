@@ -7,3 +7,5 @@
 + [URL Validation with KnockoutJS](http://jes.al/2014/07/url-validation-knockoutjs/)
 
 + [Overriding the placement of validation error messages in knockout-validation](http://www.meadow.se/wordpress/overriding-the-placement-of-validation-error-messages-in-knockout-validation/)
+
++ [Knockout-Validation Wiki](https://github.com/Knockout-Contrib/Knockout-Validation/wiki)
