@@ -19,3 +19,12 @@
 + [10 Things I Learned from the jQuery Source](https://www.youtube.com/watch?v=i_qE1iAmjFg)
 
 + [Best of Fluent 2012: Maintainable JavaScript](https://www.youtube.com/watch?v=c-kav7Tf834)
+
+
+### KnockoutJS
+
++ [Steve Sanderson - Architecting large Single Page Applications with Knockout.js](https://www.youtube.com/watch?v=I1USsIW8aWE)
+
++ [Steve Sanderson Intro video Creator of KnockOutJs - MVVM](https://www.youtube.com/watch?v=l-BfvnepxA8)
+
++ [KnockoutJS and MVVM: Tips for Building HTML and JavaScript Web Apps](https://www.youtube.com/watch?v=LkkrcgGUcg8&t=320s)
