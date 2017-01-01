@@ -15,3 +15,5 @@
 + [A Little This, a Little _that: Understanding Scope in JavaScript - David Aragon](https://www.youtube.com/watch?v=lTUyNW9oTLo)
 
 + [Introduction to JavaScript and Browser DOM](https://www.youtube.com/watch?v=ljNi8nS5TtQ&t=678s)
+
++ [10 Things I Learned from the jQuery Source](https://www.youtube.com/watch?v=i_qE1iAmjFg)
