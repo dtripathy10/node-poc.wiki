@@ -9,3 +9,8 @@
 + [Paul Irish on Web Application Development Workflow](https://www.youtube.com/watch?v=vDbbz-BdyYc)
 
 + [Fundamentals for Great jQuery Development](https://www.youtube.com/watch?v=YcylSiDoOio)
+
++ [JavaScript Scope Chains and Closures](https://www.youtube.com/watch?v=zRZNb4GDOPI)
+
++ [A Little This, a Little _that: Understanding Scope in JavaScript - David Aragon](https://www.youtube.com/watch?v=lTUyNW9oTLo)
+
