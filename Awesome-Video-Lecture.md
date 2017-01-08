@@ -26,6 +26,8 @@
 
 + [John Resig: The DOM is a Mess](https://www.youtube.com/watch?v=dgI52y27O_I)
 
++ [Web Performance Crash Course - Fluent 2013 - Ilya Grigorik](https://www.youtube.com/playlist?list=PLS3jzvALRSe6uP9gVfXLCG6nWo7M0hAJY)
+
 ### KnockoutJS
 
 + [Steve Sanderson - Architecting large Single Page Applications with Knockout.js](https://www.youtube.com/watch?v=I1USsIW8aWE)
