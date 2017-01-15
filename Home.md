@@ -76,3 +76,9 @@ I started working on nodejs platform in late November, 2015 while working as a f
 ##### Theory
 
 + [Distributed System Design](Distributed-System-Design)
+
+
+
+##### Scalable Architecture
+
++ [Scalable Internet Architectures - Theo Schlossnagle](https://www.youtube.com/watch?v=2WuT2rdLK5A)
